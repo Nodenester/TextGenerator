@@ -1,0 +1,35 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+
+## NuGet
+**/[Pp]ackages/*
+*.nupkg
+**/project.lock.json
+**/project.fragment.lock.json
+
+## Secrets / keys
+*.pem
+*.pfx
+*.key
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Dropbox conflict copies
+*Konfliktkopia*
